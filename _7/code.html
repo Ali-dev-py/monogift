@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="fa"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>درباره ما | مونو گیفت</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        @font-face {
+            font-family: 'Inter';
+            src: url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-container": "#fd761a",
+                        "on-primary-fixed": "#00174d",
+                        "primary-container": "#1a56db",
+                        "on-secondary-fixed": "#341100",
+                        "on-secondary-container": "#5c2400",
+                        "on-tertiary-fixed-variant": "#3d4759",
+                        "inverse-surface": "#2e3132",
+                        "tertiary": "#404a5d",
+                        "on-tertiary-container": "#d4def5",
+                        "secondary-fixed": "#ffdbca",
+                        "surface-container": "#edeef0",
+                        "on-secondary-fixed-variant": "#783200",
+                        "on-primary": "#ffffff",
+                        "surface-bright": "#f8f9fb",
+                        "secondary-fixed-dim": "#ffb690",
+                        "outline-variant": "#c3c5d7",
+                        "on-surface-variant": "#434654",
+                        "background": "#f8f9fb",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed-variant": "#003dab",
+                        "surface-variant": "#e1e2e4",
+                        "primary": "#003fb1",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed": "#121c2c",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed-dim": "#bdc7dd",
+                        "surface-tint": "#1353d8",
+                        "inverse-on-surface": "#f0f1f3",
+                        "surface": "#f8f9fb",
+                        "secondary": "#9d4300",
+                        "tertiary-container": "#586275",
+                        "surface-container-low": "#f3f4f6",
+                        "outline": "#737686",
+                        "tertiary-fixed": "#d9e3fa",
+                        "on-error-container": "#93000a",
+                        "inverse-primary": "#b5c4ff",
+                        "surface-container-high": "#e7e8ea",
+                        "surface-dim": "#d9dadc",
+                        "error": "#ba1a1a",
+                        "primary-fixed-dim": "#b5c4ff",
+                        "surface-container-highest": "#e1e2e4",
+                        "on-surface": "#191c1e",
+                        "primary-fixed": "#dbe1ff",
+                        "on-primary-container": "#d4dcff",
+                        "on-background": "#191c1e",
+                        "error-container": "#ffdad6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-sm": "8px",
+                        "section-gap-desktop": "80px",
+                        "stack-md": "16px",
+                        "section-gap-mobile": "40px",
+                        "grid-margin-desktop": "64px",
+                        "stack-lg": "24px",
+                        "grid-gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "title-sm": ["Inter"],
+                        "headline-md-mobile": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "display-lg-mobile": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "title-sm": ["20px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "headline-md-mobile": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "display-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface">
+<!-- TopNavBar -->
+<header class="sticky top-0 w-full z-50 bg-surface-container-lowest shadow-sm">
+<div class="flex justify-between items-center max-w-[1280px] mx-auto px-grid-margin-desktop py-4">
+<div class="font-display-lg text-display-lg font-bold text-primary">Mono Gift</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-200 font-body-md text-body-md" href="#">Home</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-200 font-body-md text-body-md" href="#">Products</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-200 font-body-md text-body-md" href="#">Services</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-200 font-body-md text-body-md" href="#">Portfolio</a>
+<a class="text-secondary border-b-2 border-secondary pb-1 font-body-md text-body-md" href="#">About</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-200 font-body-md text-body-md" href="#">Contact</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="bg-primary text-on-primary px-6 py-2 rounded-lg font-label-sm text-label-sm hover:bg-on-primary-fixed-variant transition-all duration-300">Inquiry</button>
+</div>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-[716px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover brightness-[0.7]" data-alt="A luxurious and minimalist office interior of a high-end corporate gifting agency. Soft morning sunlight streams through large windows, illuminating organized shelves of elegant gift boxes. The aesthetic is professional yet warm, featuring a palette of navy blue and soft orange accents. A high-quality lifestyle photograph with shallow depth of field, emphasizing a premium and sophisticated brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSZdOuqCgnvSS26I0j6Zn9rCpnesUGZtHW5kEetd3xzMNcgc0Udn-1w7f7wMtH8e4yJrc0k-Ygg50LTN8joPmafCz2lqX7grQVpUAcA99o0sgi1h_F8YoIMmnOGEyFDz_cFw2NwXdPuatAQB50fVERbyNzdL3ChdI-pv81gI5JvASzjfk9_0Q6gq7Gd6176FNge99HbrSECmWDjiq1tbmxl5OppnsP5Wv_34LvVqaIVA_dGyCED14-LtJRq32xoyNjwSRwoVJJs-Y"/>
+</div>
+<div class="relative z-10 text-center px-grid-margin-desktop max-w-4xl">
+<h1 class="font-display-lg text-display-lg text-on-primary mb-stack-md leading-tight">هدیه، رسانه برند شماست</h1>
+<p class="font-body-lg text-body-lg text-white opacity-90 mb-stack-lg max-w-2xl mx-auto">داستان ده ساله مونو گیفت؛ جایی که خلاقیت با استراتژی برندینگ پیوند می‌خورد تا ارزشمندترین پیام‌های شما را در قالب هدایای تبلیغاتی نوبل به دست مخاطبان برساند.</p>
+<div class="flex justify-center gap-4">
+<button class="bg-secondary text-on-primary px-8 py-3 rounded-lg font-title-sm text-title-sm hover:scale-105 transition-transform duration-300">مشاهده کاتالوگ</button>
+<button class="bg-white/10 backdrop-blur-md border border-white/30 text-white px-8 py-3 rounded-lg font-title-sm text-title-sm hover:bg-white/20 transition-all">ارتباط با ما</button>
+</div>
+</div>
+</section>
+<!-- Company History & Experience -->
+<section class="py-section-gap-desktop max-w-[1280px] mx-auto px-grid-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-grid-gutter items-center">
+<div class="order-2 md:order-1">
+<div class="inline-block bg-primary-container/10 text-primary px-4 py-1 rounded-full font-label-sm text-label-sm mb-stack-md">داستان ما</div>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-stack-lg">بیش از یک دهه تجربه در خلق لبخندهای ماندگار</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 leading-relaxed">
+                        مونو گیفت از سال ۱۳۹۳ با ماموریت تغییر نگاه به هدایای تبلیغاتی فعالیت خود را آغاز کرد. ما معتقدیم یک هدیه خوب، فراتر از یک کالا، یک ابزار قدرتمند برای انتقال پیام و تثبیت جایگاه برند شما در ذهن مخاطب است.
+                    </p>
+<div class="grid grid-cols-3 gap-6 pt-6 border-t border-surface-variant">
+<div>
+<div class="font-display-lg text-display-lg text-secondary">+۱۰</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">سال تجربه</div>
+</div>
+<div>
+<div class="font-display-lg text-display-lg text-secondary">+۵۰۰</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">پروژه موفق</div>
+</div>
+<div>
+<div class="font-display-lg text-display-lg text-secondary">+۲۰۰</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">برند همکار</div>
+</div>
+</div>
+</div>
+<div class="order-1 md:order-2 relative">
+<div class="rounded-xl overflow-hidden shadow-xl aspect-square">
+<img class="w-full h-full object-cover" data-alt="A professional collaborative workspace in a modern design studio. Team members are seen in a blurry background, while the foreground focuses on high-quality sample materials like leather, fine paper, and elegant metal finishes used for premium gifting. The lighting is warm and inviting, emphasizing a collaborative and creative atmosphere. High-resolution photography with a luxury feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5P7tFAQDjKv2wpcpdJoDA-bkQwZAzxl0ltA5X6DII5zHzl6jOV4-NBBdbgQeumIWZ40QIhlQ-2QAhpwWnymOIpAtBIIfkMeud26ekEyx0thjeOXKHS44xEpgCHy2Uac6VOEocuOR3z_kFYIi608dv8UT3El2a7J9ktZ9T2rHRkPXJVqezH4RU7CSbIx6aYosqlDXklUot24BELobv61Org8Y4ztwpWIOHjJT3pZSAdoFpiaO2ydTlsJzIwWhZ1E1MAOYwbw9_D10"/>
+</div>
+<div class="absolute -bottom-6 -right-6 bg-white p-6 rounded-lg shadow-lg border border-surface-variant hidden lg:block">
+<p class="font-title-sm text-title-sm text-primary">تضمین کیفیت مونو گیفت</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">استانداردهای نوبل در تمام جزئیات</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Mission & Values (Bento Grid) -->
+<section class="py-section-gap-desktop bg-surface-container-low">
+<div class="max-w-[1280px] mx-auto px-grid-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-4">مأموریت و ارزش‌های ما</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">ما در مونو گیفت بر پایه اصولی ایستاده‌ایم که هر پروژه را به یک اثر هنری منحصر‌به‌فرد تبدیل می‌کند.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 lg:grid-cols-6 gap-6">
+<!-- Value 1 -->
+<div class="md:col-span-2 lg:col-span-3 bg-white p-10 rounded-xl shadow-sm border border-surface-variant hover:shadow-md transition-shadow">
+<span class="material-symbols-outlined text-4xl text-primary mb-6">workspace_premium</span>
+<h3 class="font-title-sm text-title-sm mb-4">کیفیت بی قید و شرط</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">ما در انتخاب متریال و اجرای جزئیات هیچ حد و مرزی برای کیفیت قائل نیستیم. هر هدیه با برند مونو گیفت، نشانی از تعهد ما به عالی بودن است.</p>
+</div>
+<!-- Value 2 -->
+<div class="md:col-span-2 lg:col-span-3 bg-white p-10 rounded-xl shadow-sm border border-surface-variant hover:shadow-md transition-shadow">
+<span class="material-symbols-outlined text-4xl text-secondary mb-6">lightbulb</span>
+<h3 class="font-title-sm text-title-sm mb-4">خلاقیت و نوآوری</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">تکرار در مونو گیفت جایی ندارد. تیم طراحی ما همواره در تلاش است تا با ایده‌های نو، هدایایی متفاوت و تاثیرگذار خلق کند.</p>
+</div>
+<!-- Value 3 -->
+<div class="md:col-span-2 lg:col-span-2 bg-primary text-on-primary p-8 rounded-xl flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-4xl mb-6">psychology</span>
+<h3 class="font-title-sm text-title-sm mb-4">مشاوره استراتژیک</h3>
+</div>
+<p class="font-label-sm text-label-sm opacity-90">ما فقط فروشنده هدیه نیستیم؛ ما مشاور شما در انتخاب بهترین رسانه برای انتقال پیام برندتان هستیم.</p>
+</div>
+<!-- Value 4 -->
+<div class="md:col-span-2 lg:col-span-2 bg-white p-8 rounded-xl shadow-sm border border-surface-variant">
+<span class="material-symbols-outlined text-4xl text-on-surface-variant mb-6">group_add</span>
+<h3 class="font-title-sm text-title-sm mb-4">تعهد به مشتری</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant">همراهی از اولین جلسه مشاوره تا لحظه تحویل نهایی و فراتر از آن، وظیفه تیم پشتیبانی ماست.</p>
+</div>
+<!-- Value 5 -->
+<div class="md:col-span-4 lg:col-span-2 bg-secondary-container text-on-secondary-container p-8 rounded-xl">
+<span class="material-symbols-outlined text-4xl mb-6">eco</span>
+<h3 class="font-title-sm text-title-sm mb-4">مسئولیت اجتماعی</h3>
+<p class="font-label-sm text-label-sm opacity-90">حمایت از تولید داخلی و رویکرد دوستدار محیط‌زیست در انتخاب متریال‌های پایدار.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Team Section -->
+<section class="py-section-gap-desktop max-w-[1280px] mx-auto px-grid-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div class="max-w-xl">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-4">خالقان تجربه مونو گیفت</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">تیمی متخصص از طراحان، استراتژیست‌ها و متخصصان تامین کالا که با عشق برای درخشش برند شما تلاش می‌کنند.</p>
+</div>
+<div class="flex gap-2">
+<button class="p-3 rounded-full border border-surface-variant hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+<button class="p-3 rounded-full border border-surface-variant hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-grid-gutter">
+<!-- Team Member 1 -->
+<div class="group">
+<div class="relative overflow-hidden rounded-xl aspect-[3/4] mb-4">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="A professional portrait of a senior creative director in a bright, modern office. A man in his late 30s with a warm and confident expression, wearing a stylish smart-casual outfit. Background features subtle hints of design sketches and premium packaging samples. Minimalist, high-end corporate photography style with soft natural lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyqC4IE0jJh_CR1Jj7SIJUJK3otKrDKv5kByYF2aTztb9rd5_frKo4Oml-aGLRhWfaHoDreUZHEE5cTHnc8WSIM3-AD_PoQ8yLCL6ILc6tJr8_kqFdl9VNJ_ReqR081AeePlX5Zm38DCGAELYHzLxG5pMsOCzifcizzuq0NgXSaI1OOAbP7k7yg52zdO762fmIx3H0Qw_BeQDEZLjVMtqtvZorkbvqJKRBO3mNzYBVD5Rd9l7AS_2AFEpvFxA1gb0NX-9BCtPhRbw"/>
+</div>
+<h4 class="font-title-sm text-title-sm text-on-surface">آرش راد</h4>
+<p class="font-label-sm text-label-sm text-primary uppercase tracking-wider">مدیر اجرایی</p>
+</div>
+<!-- Team Member 2 -->
+<div class="group">
+<div class="relative overflow-hidden rounded-xl aspect-[3/4] mb-4">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Professional headshot of a female head of design in a clean, creative workspace. She has a focused yet friendly smile, wearing a professional navy blazer. The lighting is balanced and crisp, with a minimalist office setting in the background. Corporate-chic aesthetic with a focus on professionalism and creativity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA304QS0JHUP7xmWFbb6k0ZjRn4RGK3Ihxph69r012f_eU6qgfUpMS_cvLIkpVB-5MJeVJwYnp4h5ReRpOO4CKBKyZh-3L-wvDHreggSD9K7CCV9cSrkEYaQtZZmdWchdRJpOMSwaxZRj4Qf3mCkVmqoe2Pa5uM0FZcOMfIktwSeLbIVGF1lkB8JGckHmiUrEL1Mt51K9NMRXjJrAOT8OVq2_T9phb-cLswB9gHxLLbPm5FN6_q2-WQxobYCyLsqKa73caLnFIe45o"/>
+</div>
+<h4 class="font-title-sm text-title-sm text-on-surface">سارا همتی</h4>
+<p class="font-label-sm text-label-sm text-primary uppercase tracking-wider">مدیر خلاقیت</p>
+</div>
+<!-- Team Member 3 -->
+<div class="group">
+<div class="relative overflow-hidden rounded-xl aspect-[3/4] mb-4">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="A professional male production manager in an upscale industrial-modern setting. He is looking confidently at the camera, leaning against a clean wooden table. The lighting is sophisticated, creating a high-contrast premium feel. Corporate photography with a focus on trust and operational excellence." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA05yt6cHTDEhrraCVdn80zZnzQ5-UBD-3gfcUa9xHXSIwZ0iYwNYTkpx-8FqmDzMnt2p48uiJ2UcYB4qNp3LaJshuYkaonb3epseiExiw5yUfduBoUFmaDiR6sW5xXnMpISaan5QD8vw3dMR7afVftqEnVjADaFS1cqRiq_Rzimz726KSjgA-tJiVlH4VwWbilAwXfVVX4hMnqjgbTFEXmBLQJOfcCcGCrBU5KuOW6n7OwvnLT7LSi_xSuaB1_-tl4bOsCgcb9ys8"/>
+</div>
+<h4 class="font-title-sm text-title-sm text-on-surface">علی مرادی</h4>
+<p class="font-label-sm text-label-sm text-primary uppercase tracking-wider">مدیر تولید</p>
+</div>
+<!-- Team Member 4 -->
+<div class="group">
+<div class="relative overflow-hidden rounded-xl aspect-[3/4] mb-4">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Portrait of a female client relationship manager in a luxury office environment. She is smiling warmly, wearing professional attire. The background is a blurred high-end lounge area with neutral tones. Elegant and inviting photography style emphasizing customer care and premium service." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-36xlp32gAlX1nZ1bDrYU1uuK2orvdc3QgLS9ze93Hrmfa8sibLLLys4UwC_c_HMUiKAMXjbHBDepUp88JsrJUzt9JYA-jSenmDDHRXnhQiceVxLqRYePQ8kfb-9oYb8r916jOxE8rqM4QvHlnUaBPVbyXsIgHfAXPTu8GWeKDodOZ512Oxaz9LZQBUm6a_RVBwQTcTY9USJDL9OA1oZbgc8QeqWAVsfnT44qDudu0U9SIJvXjwZftURxTCds61e0ry3XMrWx-nU"/>
+</div>
+<h4 class="font-title-sm text-title-sm text-on-surface">مریم باقری</h4>
+<p class="font-label-sm text-label-sm text-primary uppercase tracking-wider">مدیر روابط مشتریان</p>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-section-gap-desktop">
+<div class="max-w-[1280px] mx-auto px-grid-margin-desktop">
+<div class="bg-primary-container rounded-3xl p-12 lg:p-20 text-center relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full -translate-y-1/2 translate-x-1/2"></div>
+<div class="absolute bottom-0 left-0 w-96 h-96 bg-white/5 rounded-full translate-y-1/2 -translate-x-1/2"></div>
+<h2 class="font-display-lg text-display-lg text-on-primary mb-stack-md relative z-10">آماده‌اید تا برند خود را هدیه دهید؟</h2>
+<p class="font-body-lg text-body-lg text-on-primary-container mb-stack-lg max-w-2xl mx-auto relative z-10">با ما در ارتباط باشید تا با مشاوره رایگان، بهترین مسیر را برای ارتقای تصویر برند شما از طریق هدایای تبلیغاتی نوبل ترسیم کنیم.</p>
+<div class="flex flex-col sm:flex-row justify-center gap-4 relative z-10">
+<button class="bg-white text-primary px-10 py-4 rounded-xl font-title-sm text-title-sm hover:bg-surface-bright transition-colors">مشاوره رایگان</button>
+<button class="border border-white/50 text-white px-10 py-4 rounded-xl font-title-sm text-title-sm hover:bg-white/10 transition-colors">تماس مستقیم</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full pt-section-gap-desktop pb-8 bg-surface-container-high">
+<div class="grid grid-cols-12 gap-grid-gutter max-w-[1280px] mx-auto px-grid-margin-desktop">
+<div class="col-span-12 lg:col-span-4 mb-stack-lg">
+<div class="font-headline-md text-headline-md font-bold text-primary mb-4">Mono Gift</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-sm mb-6">مجموعه مونو گیفت، پیشرو در طراحی و تامین هدایای تبلیغاتی نوبل با تمرکز بر کیفیت، خلاقیت و تاثیرگذاری برند.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-surface-variant flex items-center justify-center text-on-surface-variant hover:bg-primary hover:text-white transition-all" href="#"><span class="material-symbols-outlined text-sm">share</span></a>
+<a class="w-10 h-10 rounded-full bg-surface-variant flex items-center justify-center text-on-surface-variant hover:bg-primary hover:text-white transition-all" href="#"><span class="material-symbols-outlined text-sm">alternate_email</span></a>
+<a class="w-10 h-10 rounded-full bg-surface-variant flex items-center justify-center text-on-surface-variant hover:bg-primary hover:text-white transition-all" href="#"><span class="material-symbols-outlined text-sm">call</span></a>
+</div>
+</div>
+<div class="col-span-6 lg:col-span-2">
+<h4 class="font-title-sm text-title-sm text-on-surface mb-6">دسترسی سریع</h4>
+<ul class="space-y-4">
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">محصولات نوبل</a></li>
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">خدمات چاپ</a></li>
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">نمونه کارها</a></li>
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">درباره ما</a></li>
+</ul>
+</div>
+<div class="col-span-6 lg:col-span-2">
+<h4 class="font-title-sm text-title-sm text-on-surface mb-6">قوانین</h4>
+<ul class="space-y-4">
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">Terms of Service</a></li>
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">Shipping Policy</a></li>
+<li><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors" href="#">FAQ</a></li>
+</ul>
+</div>
+<div class="col-span-12 lg:col-span-4 mt-8 lg:mt-0">
+<h4 class="font-title-sm text-title-sm text-on-surface mb-6">خبرنامه</h4>
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-4">برای دریافت جدیدترین کاتالوگ‌ها و تخفیف‌های ویژه عضو شوید.</p>
+<form class="flex gap-2">
+<input class="flex-1 bg-white border border-surface-variant rounded-lg px-4 py-2 focus:ring-2 focus:ring-primary focus:border-transparent outline-none" placeholder="ایمیل شما" type="email"/>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-lg font-label-sm text-label-sm hover:bg-on-primary-fixed-variant transition-colors">عضویت</button>
+</form>
+</div>
+<div class="col-span-12 mt-16 pt-8 border-t border-surface-variant text-center">
+<p class="font-label-sm text-label-sm text-on-surface-variant opacity-80 hover:opacity-100 transition-opacity">© 2024 Mono Gift. All rights reserved.</p>
+</div>
+</div>
+</footer>
+<script>
+        // Simple scroll reveal interaction
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        entry.target.classList.remove('opacity-0', 'translate-y-10');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('section').forEach(section => {
+                section.classList.add('transition-all', 'duration-700', 'ease-out', 'opacity-0', 'translate-y-10');
+                observer.observe(section);
+            });
+        });
+    </script>
+</body></html>

@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="fa"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>مونو گیفت | هدایای تبلیغاتی و سازمانی لوکس</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts: Inter for branding and Vazirmatn for Persian text -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Vazirmatn:wght@300;400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            font-family: 'Vazirmatn', 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+        .luxury-shadow {
+            box-shadow: 0px 4px 20px rgba(31, 41, 58, 0.05);
+        }
+        .section-gap {
+            padding-top: 80px;
+            padding-bottom: 80px;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-highest": "#e1e2e4",
+                      "on-secondary-fixed-variant": "#783200",
+                      "on-background": "#191c1e",
+                      "inverse-on-surface": "#f0f1f3",
+                      "primary-container": "#1a56db",
+                      "tertiary-fixed": "#d9e3fa",
+                      "outline-variant": "#c3c5d7",
+                      "on-tertiary-fixed": "#121c2c",
+                      "primary-fixed-dim": "#b5c4ff",
+                      "surface-bright": "#f8f9fb",
+                      "error-container": "#ffdad6",
+                      "surface-container-low": "#f3f4f6",
+                      "surface-container": "#edeef0",
+                      "tertiary-fixed-dim": "#bdc7dd",
+                      "tertiary": "#404a5d",
+                      "surface-dim": "#d9dadc",
+                      "on-surface": "#191c1e",
+                      "on-error": "#ffffff",
+                      "secondary-fixed-dim": "#ffb690",
+                      "primary": "#003fb1",
+                      "secondary": "#9d4300",
+                      "on-secondary-fixed": "#341100",
+                      "on-tertiary-fixed-variant": "#3d4759",
+                      "on-primary-fixed": "#00174d",
+                      "on-secondary-container": "#5c2400",
+                      "surface-variant": "#e1e2e4",
+                      "outline": "#737686",
+                      "inverse-primary": "#b5c4ff",
+                      "secondary-container": "#fd761a",
+                      "on-primary-fixed-variant": "#003dab",
+                      "on-tertiary": "#ffffff",
+                      "tertiary-container": "#586275",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary-fixed": "#ffdbca",
+                      "on-surface-variant": "#434654",
+                      "surface-container-high": "#e7e8ea",
+                      "background": "#f8f9fb",
+                      "on-primary": "#ffffff",
+                      "inverse-surface": "#2e3132",
+                      "on-tertiary-container": "#d4def5",
+                      "surface-tint": "#1353d8",
+                      "on-secondary": "#ffffff",
+                      "primary-fixed": "#dbe1ff",
+                      "on-primary-container": "#d4dcff",
+                      "surface": "#f8f9fb",
+                      "on-error-container": "#93000a",
+                      "error": "#ba1a1a"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "section-gap-mobile": "40px",
+                      "stack-md": "16px",
+                      "stack-sm": "8px",
+                      "grid-gutter": "24px",
+                      "grid-margin-desktop": "64px",
+                      "section-gap-desktop": "80px",
+                      "stack-lg": "24px"
+              },
+              "fontFamily": {
+                      "headline-md-mobile": ["Vazirmatn", "Inter"],
+                      "display-lg": ["Vazirmatn", "Inter"],
+                      "headline-md": ["Vazirmatn", "Inter"],
+                      "display-lg-mobile": ["Vazirmatn", "Inter"],
+                      "body-lg": ["Vazirmatn", "Inter"],
+                      "body-md": ["Vazirmatn", "Inter"],
+                      "title-sm": ["Vazirmatn", "Inter"],
+                      "label-sm": ["Vazirmatn", "Inter"]
+              },
+              "fontSize": {
+                      "headline-md-mobile": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                      "display-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                      "display-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "title-sm": ["20px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                      "label-sm": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "500"}]
+              }
+            },
+          },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface">
+<!-- 1. Header (TopNavBar) -->
+<header class="sticky top-0 w-full z-50 bg-surface-container-lowest dark:bg-inverse-surface shadow-sm transition-all duration-300 ease-in-out">
+<div class="flex justify-between items-center max-w-[1280px] mx-auto px-grid-margin-desktop py-4">
+<div class="flex items-center gap-8">
+<a class="font-display-lg text-display-lg font-bold text-primary dark:text-primary-fixed-dim" href="#">
+                    Mono Gift
+                </a>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-secondary dark:text-secondary-fixed-dim border-b-2 border-secondary dark:border-secondary-fixed-dim pb-1 font-body-md text-body-md transition-colors duration-200" href="#">صفحه اصلی</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors duration-200 font-body-md text-body-md" href="#">محصولات</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors duration-200 font-body-md text-body-md" href="#">خدمات</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors duration-200 font-body-md text-body-md" href="#">نمونه‌کارها</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors duration-200 font-body-md text-body-md" href="#">درباره ما</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors duration-200 font-body-md text-body-md" href="#">تماس با ما</a>
+</nav>
+</div>
+<button class="bg-secondary-container text-white px-6 py-2 rounded-lg font-bold hover:bg-secondary transition-colors duration-300">
+                درخواست مشاوره
+            </button>
+</div>
+</header>
+<!-- 2. Hero Section -->
+<section class="relative h-[600px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0 bg-cover bg-center" data-alt="A luxurious high-end corporate gift set including a leather notebook, premium pen, and artisan coffee beans, arranged elegantly on a dark blue silk fabric background with soft, dramatic directional lighting. The aesthetic is sophisticated and minimalist, using a deep navy and gold palette to evoke a sense of prestige and quality." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCH5fUGWQrmt6_w_epuhWUkFnKovFkWxUneiUzvtSp9JclKb9y9rCTlwzREb8xa7sQMFQNcTpcmav6wtfZMUgFQi2WoJiybFRxO13DuGylgz-218gKsjHuo071aGiuPYT3jJdXpc0uPh8RiOzfI8SAmhScDzZXnXBHxb6CyDkrqyMhJzN0OBEcd_ecX9mprnWowXHXB2y5vtPl-B2dR657pHQaF51Kq3i_9At8nhMKGVUFeZoJZxZeRhNT1JENQeZc1PxL3y9SV330')">
+<div class="absolute inset-0 bg-primary/60 mix-blend-multiply"></div>
+</div>
+<div class="relative z-10 max-w-[1280px] mx-auto px-grid-margin-desktop w-full text-white">
+<div class="max-w-2xl">
+<h1 class="font-display-lg text-display-lg mb-4">هدیه‌ای ماندگار برای برند شما</h1>
+<p class="font-body-lg text-body-lg mb-8 opacity-90 leading-relaxed">تخصص در طراحی و تولید هدایای تبلیغاتی سازمانی با کیفیت برتر و بسته‌بندی‌های منحصربه‌فرد برای مخاطبان خاص شما.</p>
+<div class="flex gap-4">
+<button class="bg-primary text-white px-8 py-4 rounded-lg font-bold hover:bg-on-primary-fixed-variant transition-all">مشاهده محصولات</button>
+<button class="bg-secondary-container text-white px-8 py-4 rounded-lg font-bold hover:bg-secondary transition-all">درخواست مشاوره</button>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. Stats (Achievements) -->
+<section class="max-w-[1280px] mx-auto px-grid-margin-desktop py-16 -mt-12 relative z-20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-grid-gutter">
+<div class="bg-surface-container-lowest p-8 rounded-xl luxury-shadow text-center flex flex-col items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-4xl mb-2">history_edu</span>
+<span class="font-display-lg text-primary text-3xl font-bold">۱۲+</span>
+<span class="font-label-sm text-on-surface-variant">سال تجربه</span>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl luxury-shadow text-center flex flex-col items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-4xl mb-2">sentiment_satisfied</span>
+<span class="font-display-lg text-primary text-3xl font-bold">۵۰۰۰+</span>
+<span class="font-label-sm text-on-surface-variant">مشتری راضی</span>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl luxury-shadow text-center flex flex-col items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-4xl mb-2">verified</span>
+<span class="font-display-lg text-primary text-3xl font-bold">۱۰۰٪</span>
+<span class="font-label-sm text-on-surface-variant">تضمین کیفیت</span>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl luxury-shadow text-center flex flex-col items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-4xl mb-2">local_shipping</span>
+<span class="font-display-lg text-primary text-3xl font-bold">سراسری</span>
+<span class="font-label-sm text-on-surface-variant">ارسال به کشور</span>
+</div>
+</div>
+</section>
+<!-- 4. Product Categories -->
+<section class="max-w-[1280px] mx-auto px-grid-margin-desktop section-gap">
+<div class="text-center mb-12">
+<h2 class="font-headline-md text-primary mb-2">محصولات ما</h2>
+<p class="font-body-md text-on-surface-variant">از هدایای اقتصادی تا لوکس‌ترین گزینه‌ها</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-grid-gutter">
+<!-- Category Card 1 -->
+<div class="group cursor-pointer">
+<div class="aspect-square rounded-xl overflow-hidden mb-4 luxury-shadow transition-transform duration-300 group-hover:-translate-y-2">
+<img class="w-full h-full object-cover" data-alt="A clean, minimalist office desk setup with high-end corporate stationery, a leather-bound planner, and a sleek metal pen, presented in a bright, modern office setting with natural light and soft shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5NWDqH0fELFrUH-CheNydBOTZEFTmHJ9INJ9ygTlj8tKZhUCQtn5s9Cerc82W-7WJm4PvS8Fqk54ea3cKWU-rWwzZvs6LzsIwkgW6FzHmxn83U9qV_TNym6IAhChmJxlJN94DcC-fdULQx0XTMcQWxFgZWMMmncZa7-J0TG4U6Vr997-vx5zWBSm8zR7aXWmpkzbzsL5DEpljPPhIiVsjOqX38UqchLZw0LVUoiHjcHj1W5ibjPRhsX8W7qG-n4q1PrRIIbRBB5M"/>
+</div>
+<h3 class="font-title-sm text-on-surface text-center">مدیریتی و اداری</h3>
+</div>
+<!-- Category Card 2 -->
+<div class="group cursor-pointer">
+<div class="aspect-square rounded-xl overflow-hidden mb-4 luxury-shadow transition-transform duration-300 group-hover:-translate-y-2">
+<img class="w-full h-full object-cover" data-alt="Modern tech gadgets like a wireless charging pad, premium bluetooth earbuds, and a sleek power bank, all featuring minimal branding on matte surfaces, photographed on a light gray tech-focused background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgzEtgGv9uvHAT_3IQIQYgLW8tAJMcuJ9Iu9kYem0SZEvItr93ZSbHwFTVspjQ0UTmPfDCAvjknBygoVpWvcUBlkltLn_76QnAxstZr4YjeIoYhM5PgMxAJXmjIMkPHBoPgPDrON2sXll73yoNbXYzWjR0Qqtl63aTsT2X_fKvWAVHFFFjV5kj08YthWjFU2OUbgLQc5SvLhDm8w3Byu0-WmvH96kx7RpCy5xYL2QgzeL2HycWucH73JQ8PP99N8rnpWK4o22eyk8"/>
+</div>
+<h3 class="font-title-sm text-on-surface text-center">دیجیتال و تکنولوژی</h3>
+</div>
+<!-- Category Card 3 -->
+<div class="group cursor-pointer">
+<div class="aspect-square rounded-xl overflow-hidden mb-4 luxury-shadow transition-transform duration-300 group-hover:-translate-y-2">
+<img class="w-full h-full object-cover" data-alt="An exquisite seasonal gift box filled with premium Persian sweets, a small silk scarf, and a decorative ceramic candle, arranged with festive blue and white ribbons and dried flower petals." src="https://lh3.googleusercontent.com/aida-public/AB6AXuApbBbnRQjVrGroDBiYYXYUwm72s8MNqMs2XXwWQrINr-3dAvffOz9eRXCDYL_Mo9mts58WzyeHtz-CHaz6IOTMluv_FhaOgOiaYMbx2GTRPrk6TyE9O1I74SakiE5qoIhEYS4qiZeMHHOv0ZdsJcrqTWpvo1QgJvtDwuCbEw_r0wAD3PX-mvn6jbXDIqEdKODjITEROJSI6sO3SbSdXLtzAd15RW5q1UntUlyiEyDsIjLy36iEi4lBkbBmaeyjZDF8vgQPIx1BnBk"/>
+</div>
+<h3 class="font-title-sm text-on-surface text-center">ست‌های مناسبتی</h3>
+</div>
+<!-- Category Card 4 -->
+<div class="group cursor-pointer">
+<div class="aspect-square rounded-xl overflow-hidden mb-4 luxury-shadow transition-transform duration-300 group-hover:-translate-y-2">
+<img class="w-full h-full object-cover" data-alt="A high-end luxury gift featuring a hand-painted Persian copper vase with turquoise inlay (Minakari), set against a velvet interior of a premium dark wood box with gold latches." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCW8pTBXXWvn0Dd0HKh0r72DXvasLkfCNL7AqGUh4xqOg-QmQOqsnZvzhe8YxxE-jgzj4lO0uDLTDAqHtChANdAHZ5HWTGAVM6r4EvyV5P6sfgasRM810mSNDBJ-KmxTZ6X7OZYkjwbOLq0TrRP4tWb6czj5bav3RiT1SGyvAPe41ZjxpX2V9Q-agYOTeh-YwcFTX6w7LsLO5N_twzT_Q30jSl_Jz5KsuYDE7hkaVDTK3aswZ1gJ-N_zOh8uVFjbQlVq-M8rvy3eb8"/>
+</div>
+<h3 class="font-title-sm text-on-surface text-center">لوکس و صنایع دستی</h3>
+</div>
+</div>
+<div class="mt-12 text-center">
+<button class="bg-secondary-container text-white px-8 py-3 rounded-lg font-bold hover:bg-secondary transition-all shadow-md">مشاهده همه محصولات</button>
+</div>
+</section>
+<!-- 5. Special Services -->
+<section class="bg-surface-container-low section-gap">
+<div class="max-w-[1280px] mx-auto px-grid-margin-desktop">
+<h2 class="font-headline-md text-primary text-center mb-12">چرا ما را انتخاب کنید؟</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-grid-gutter">
+<div class="bg-surface-container-lowest p-8 rounded-xl luxury-shadow flex flex-col items-center text-center">
+<div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-3xl">brush</span>
+</div>
+<h3 class="font-title-sm mb-4">شخصی‌سازی اختصاصی</h3>
+<p class="font-body-md text-on-surface-variant">طراحی و حکاکی لوگو و پیام اختصاصی شما بر روی تمامی محصولات با بالاترین دقت.</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl luxury-shadow flex flex-col items-center text-center">
+<div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-3xl">support_agent</span>
+</div>
+<h3 class="font-title-sm mb-4">مشاوره رایگان</h3>
+<p class="font-body-md text-on-surface-variant">تیم متخصص ما آماده ارائه بهترین پیشنهادها متناسب با بودجه و نیاز برند شماست.</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl luxury-shadow flex flex-col items-center text-center">
+<div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-3xl">verified_user</span>
+</div>
+<h3 class="font-title-sm mb-4">تضمین کیفیت و تحویل</h3>
+<p class="font-body-md text-on-surface-variant">ما متعهد به تحویل دقیق و با کیفیت‌ترین محصولات در کوتاه‌ترین زمان ممکن هستیم.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. Portfolio (Client Gallery) -->
+<section class="max-w-[1280px] mx-auto px-grid-margin-desktop section-gap">
+<div class="mb-12 border-b border-outline-variant pb-8">
+<div class="flex flex-wrap justify-center items-center gap-12 opacity-50 grayscale hover:grayscale-0 transition-all">
+<span class="font-bold text-2xl tracking-widest">BRAND LOGO</span>
+<span class="font-bold text-2xl tracking-widest">PARTNER</span>
+<span class="font-bold text-2xl tracking-widest">CORPORATE</span>
+<span class="font-bold text-2xl tracking-widest">ENTERPRISE</span>
+<span class="font-bold text-2xl tracking-widest">CLIENT</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-grid-gutter">
+<div class="h-[400px] rounded-xl overflow-hidden luxury-shadow">
+<img class="w-full h-full object-cover" data-alt="A collection of corporate gifts featuring engraved thermos flasks and notebooks with a minimalist logo, arranged on a high-end white marble surface under soft morning light. The composition is artistic and clean, highlighting the texture of the materials." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoeMKdPEmPUPfyNfYQvSZJoyqJg80El2kJLYlGoGUqUNvU5IWbz13murlhoSTiGDtum0HhFOFA8cXzXzNsV6r9VLJlZ4VX-YFDLCUTj7gCz-8_dIyMmyBiRDETvSKSgcnqYwGdZsfh-hVy9tkSaoRqzsQEBjhZnY01GbNXwRbvlxSAOizszQv4eEyqx8-N8s1AcdVCKRZYqbOo2grgYPaZFc-N3oJ7ZHeQ5c_oKDHfhaBiJk7mOISuNG_CRIgTlJTw5GxE3xu1o7Y"/>
+</div>
+<div class="h-[400px] rounded-xl overflow-hidden luxury-shadow">
+<img class="w-full h-full object-cover" data-alt="Close-up of a premium leather corporate wallet and belt set in a navy blue presentation box, lined with velvet. The lighting is focused on the stitching details and the embossed brand logo, creating a luxurious feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuATLVheAaW-txdxb_SiIoBnpuGGEtfwkQ2RGbkdB19UPGq3uONVP3tTpy6glfBZisJ3ksVrgVenF5b7OwBkiXOY_ukDk1T38pko52kjv7eeNXZ6J1xL0fgcvPkmMLuBjkYD-fQmViA1ZGmk0Rz7Sv2LkRFi5NnpnETL0cvrQuh83EeU73Dm6IWkgH7wq6jR_uDNtol0hKD59NWBPGddbnZQBJyI3dbPmIJ1rtdPYpM1si_1AgQ-Eypb7GQ7JLAuotIyzInfP0sSONc"/>
+</div>
+<div class="h-[400px] rounded-xl overflow-hidden luxury-shadow">
+<img class="w-full h-full object-cover" data-alt="A beautiful array of traditional Persian ceramics used as corporate gifts, featuring intricate blue floral patterns, showcased in a modern light-filled studio. Each piece is nestled in a bespoke eco-friendly kraft paper box with a ribbon." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCseD47yy8sYtx7dqM3Rw7dvWBw2Yy6Gwg7pEwNnq8WouLo6cnfpox-djvcm6nEC3VtKebmyjwoSQUNTyBXOdy13OeygASzrFnVHabXVUUg-IEQScthG9ulGhtq8fcruK8zq349-1Prrm6kGqJX0w3u1uroTqopzyNzTWuC4wPqVNsLfEIQ1CL2j3QhnaNPcVe2fL3fc7_fW2q4Imyf0jb8xHW9R_cK94_j15kQxzcvX6Wzzvx3WTH79aGliUjQh5dU-KmkY2QUv8"/>
+</div>
+</div>
+</section>
+<!-- 7. Testimonials -->
+<section class="bg-surface-container-high section-gap">
+<div class="max-w-[1280px] mx-auto px-grid-margin-desktop">
+<h2 class="font-headline-md text-primary text-center mb-12">نظرات مشتریان ما</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-grid-gutter">
+<div class="bg-surface-container-lowest p-8 rounded-xl luxury-shadow">
+<div class="flex items-center gap-4 mb-6">
+<img class="w-16 h-16 rounded-full object-cover" data-alt="Professional portrait of a middle-aged male executive in a smart casual suit, smiling confidently. Soft studio lighting, neutral background, professional corporate profile style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9x93IX2bZ1d6jG7L_yC2_OOosuNvj3s--BHAmY-l2tFQ8VHArs8O1KEOaiG77lstOZ1_dwwWYskirRtPxZoRloIJWYRoQXf0U0Tc2p52asmTy1tQnDztt4_lm0oC2D0O4aZiRV9D-HJr-5d9JNA4AM7tZVan5yd2gIiloUagja3Q5lY4vIaY_5681A-PwEn9xMPc2iLc0kFdiXE8x33onWjMWr9kG_O9f6vfyCdmzHynOnsgPUYCoqAn74x90-q4aRsSxllpM9NU"/>
+<div>
+<h4 class="font-title-sm">علی رضایی</h4>
+<p class="font-label-sm text-on-surface-variant">مدیر بازرگانی شرکت الوند</p>
+</div>
+</div>
+<p class="font-body-md text-on-surface-variant italic leading-relaxed">"کیفیت هدایا و دقت در چاپ لوگو فراتر از انتظار ما بود. همکاری با مونو گیفت تجربه‌ای حرفه‌ای و بدون دغدغه است."</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl luxury-shadow">
+<div class="flex items-center gap-4 mb-6">
+<img class="w-16 h-16 rounded-full object-cover" data-alt="Professional portrait of a young female HR manager, wearing a modern hijab and professional attire. Warm and approachable expression, minimalist office background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuByN0F9SbJGkLuY4lLLVBneadS3eIMUOmnxMGPnwh9d7_QYuP5h4YL2jlxGDuAvb-SdG6TkrGBZGzUUp3xeuDzp-QOgX_ZkTUIkdVKnYehdiPkH9HjeF81ZxS543Mbh-n1Kp0y31Nis8PiDhDZqAQqbglfvJZzZYXS1f23sNuGV1vRVV8udRsu9FEpTmQO4PoTofQtv9nxez5M5kUJaEKuqLqjOlpHfQwGmnC5m9xcwTj24FDmJ5LBt4Hou0Ju3W3ZX2Hne9xBszDQ"/>
+<div>
+<h4 class="font-title-sm">مریم سعیدی</h4>
+<p class="font-label-sm text-on-surface-variant">مدیر منابع انسانی دیجی‌کالا</p>
+</div>
+</div>
+<p class="font-body-md text-on-surface-variant italic leading-relaxed">"برای مراسم سالگرد تاسیس، ست‌های اختصاصی فوق‌العاده‌ای دریافت کردیم. بسته‌بندی‌ها بسیار لوکس و شکیل بودند."</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl luxury-shadow">
+<div class="flex items-center gap-4 mb-6">
+<img class="w-16 h-16 rounded-full object-cover" data-alt="Portrait of a senior executive male with grey hair, wearing a high-end tailored suit. Sophisticated look, soft focus architectural background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAObrYv6UMFxCbfVYLm3KQ33KCTgGqxM_F8ur32p64sj3eRle20fuWKESbQcU2oIYyGzAsKU2WV7YVkqa9_xZsnW34AEEiFC3er_WH75Y0f7iuZouc2p10_9w6YbQA0zZMMUNF4P2jgPiXvbIjRG1N-0qT_VxPNbGL1XhvENk64XpK-VIGOMNn8g5lQDXEOrBWIQn_C3epOKUEp0Dw7Rb-aM0LhR80L4X-606vyRHfkRF4w9DrWh8cy7Ucwwn3H-69HPRBKmxVYW2M"/>
+<div>
+<h4 class="font-title-sm">حمید زمانی</h4>
+<p class="font-label-sm text-on-surface-variant">مدیرعامل هولدینگ پارس</p>
+</div>
+</div>
+<p class="font-body-md text-on-surface-variant italic leading-relaxed">"سرعت عمل در تحویل سفارش‌های عمده نقطه قوت اصلی مونو گیفت است. حتما در پروژه‌های آتی همکاری خواهیم داشت."</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. Ordering Process -->
+<section class="max-w-[1280px] mx-auto px-grid-margin-desktop section-gap">
+<h2 class="font-headline-md text-primary text-center mb-16">سفارش هدیه تبلیغاتی در ۴ گام ساده</h2>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-grid-gutter relative">
+<!-- Connecting Line (Desktop Only) -->
+<div class="hidden md:block absolute top-12 left-0 right-0 h-0.5 bg-outline-variant -z-10"></div>
+<div class="flex flex-col items-center text-center">
+<div class="w-24 h-24 bg-surface-container-lowest rounded-full flex items-center justify-center border-4 border-secondary text-secondary font-display-lg text-4xl mb-6 luxury-shadow relative z-10 bg-white">۱</div>
+<h3 class="font-title-sm text-primary mb-2">مشاوره</h3>
+<p class="font-label-sm text-on-surface-variant">بررسی نیازها و بودجه شما</p>
+</div>
+<div class="flex flex-col items-center text-center">
+<div class="w-24 h-24 bg-surface-container-lowest rounded-full flex items-center justify-center border-4 border-secondary text-secondary font-display-lg text-4xl mb-6 luxury-shadow relative z-10 bg-white">۲</div>
+<h3 class="font-title-sm text-primary mb-2">طراحی</h3>
+<p class="font-label-sm text-on-surface-variant">طراحی اختصاصی و تایید نهایی</p>
+</div>
+<div class="flex flex-col items-center text-center">
+<div class="w-24 h-24 bg-surface-container-lowest rounded-full flex items-center justify-center border-4 border-secondary text-secondary font-display-lg text-4xl mb-6 luxury-shadow relative z-10 bg-white">۳</div>
+<h3 class="font-title-sm text-primary mb-2">تولید</h3>
+<p class="font-label-sm text-on-surface-variant">اجرا با بالاترین کیفیت متریال</p>
+</div>
+<div class="flex flex-col items-center text-center">
+<div class="w-24 h-24 bg-surface-container-lowest rounded-full flex items-center justify-center border-4 border-secondary text-secondary font-display-lg text-4xl mb-6 luxury-shadow relative z-10 bg-white">۴</div>
+<h3 class="font-title-sm text-primary mb-2">ارسال</h3>
+<p class="font-label-sm text-on-surface-variant">تحویل در محل شما در سراسر ایران</p>
+</div>
+</div>
+</section>
+<!-- 9. Final CTA -->
+<section class="max-w-[1280px] mx-auto px-grid-margin-desktop mb-20">
+<div class="bg-primary rounded-3xl p-12 text-center text-white relative overflow-hidden">
+<!-- Subtle Background Pattern -->
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<svg height="100%" width="100%" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<pattern height="40" id="grid" patternunits="userSpaceOnUse" width="40">
+<path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="0.5"></path>
+</pattern>
+</defs>
+<rect fill="url(#grid)" height="100%" width="100%"></rect>
+</svg>
+</div>
+<div class="relative z-10">
+<h2 class="font-display-lg text-4xl mb-6">همین امروز با ما تماس بگیرید</h2>
+<p class="font-body-lg mb-10 max-w-2xl mx-auto opacity-90">آماده‌ایم تا با بهترین هدایای تبلیغاتی، نام برند شما را در ذهن مشتریانتان ماندگار کنیم.</p>
+<button class="bg-secondary-container text-white px-12 py-4 rounded-xl font-bold text-lg hover:bg-secondary transition-all shadow-xl hover:scale-105 transform">شروع کنید</button>
+</div>
+</div>
+</section>
+<!-- 10. Footer -->
+<footer class="bg-surface-container-high dark:bg-inverse-surface w-full pt-section-gap-desktop pb-8">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-grid-gutter max-w-[1280px] mx-auto px-grid-margin-desktop">
+<!-- Brand & Info -->
+<div class="md:col-span-4 flex flex-col gap-6">
+<h2 class="font-brand-logo text-headline-md font-bold text-primary dark:text-primary-fixed-dim">Mono Gift</h2>
+<p class="font-label-sm text-on-surface-variant leading-relaxed">ارائه‌دهنده پیشرو در زمینه هدایای تبلیغاتی و سازمانی با رویکردی نوآورانه و لوکس برای ارتقای برند شما در بازارهای رقابتی.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 bg-secondary-container/10 rounded-full flex items-center justify-center text-secondary hover:bg-secondary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+<a class="w-10 h-10 bg-secondary-container/10 rounded-full flex items-center justify-center text-secondary hover:bg-secondary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">alternate_email</span>
+</a>
+<a class="w-10 h-10 bg-secondary-container/10 rounded-full flex items-center justify-center text-secondary hover:bg-secondary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">call</span>
+</a>
+</div>
+</div>
+<!-- Quick Links -->
+<div class="md:col-span-2">
+<h3 class="font-title-sm text-primary mb-6">دسترسی سریع</h3>
+<ul class="flex flex-col gap-4 font-label-sm text-on-surface-variant">
+<li><a class="hover:text-secondary transition-colors" href="#">صفحه اصلی</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#">کاتالوگ محصولات</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#">خدمات چاپ</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#">درباره ما</a></li>
+</ul>
+</div>
+<!-- Legal -->
+<div class="md:col-span-2">
+<h3 class="font-title-sm text-primary mb-6">قوانین و پشتیبانی</h3>
+<ul class="flex flex-col gap-4 font-label-sm text-on-surface-variant">
+<li><a class="hover:text-secondary transition-colors" href="#">شرایط و قوانین</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#">حریم خصوصی</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#">نحوه ارسال</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#">سوالات متداول</a></li>
+</ul>
+</div>
+<!-- Contact Info -->
+<div class="md:col-span-4">
+<h3 class="font-title-sm text-primary mb-6">ارتباط با ما</h3>
+<ul class="flex flex-col gap-4 font-label-sm text-on-surface-variant">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary">location_on</span>
+<span>تهران، خیابان ولیعصر، نرسیده به میدان ونک، ساختمان اداری نگین، واحد ۴۰۲</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary">phone</span>
+<span dir="ltr">+۹۸ ۲۱ ۸۸۰۰ ۰۰۰۰</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary">mail</span>
+<span>info@monogift.ir</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Copyright -->
+<div class="max-w-[1280px] mx-auto px-grid-margin-desktop mt-16 pt-8 border-t border-outline-variant flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-label-sm text-on-surface-variant">© ۲۰۲۴ مونو گیفت. تمامی حقوق محفوظ است.</p>
+<div class="flex gap-4 font-label-sm text-on-surface-variant">
+<span>طراحی شده با ❤️ برای برندهای برتر</span>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interaction: Change header opacity on scroll
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('glass-effect', 'shadow-md');
+            } else {
+                header.classList.remove('glass-effect', 'shadow-md');
+            }
+        });
+
+        // Micro-interaction: Smooth hover for cards
+        document.querySelectorAll('.luxury-shadow').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-4px)';
+                card.style.transition = 'all 0.3s ease';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(0)';
+            });
+        });
+    </script>
+</body></html>

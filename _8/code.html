@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="fa"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>درباره ما | مونو گیفت</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed-dim": "#bdc7dd",
+                    "tertiary": "#404a5d",
+                    "primary-fixed": "#dbe1ff",
+                    "secondary-fixed": "#ffdbca",
+                    "outline": "#737686",
+                    "primary-fixed-dim": "#b5c4ff",
+                    "outline-variant": "#c3c5d7",
+                    "surface": "#f8f9fb",
+                    "surface-variant": "#e1e2e4",
+                    "on-tertiary-fixed-variant": "#3d4759",
+                    "error": "#ba1a1a",
+                    "secondary": "#9d4300",
+                    "inverse-on-surface": "#f0f1f3",
+                    "surface-container-high": "#e7e8ea",
+                    "on-secondary-fixed-variant": "#783200",
+                    "tertiary-container": "#586275",
+                    "on-error": "#ffffff",
+                    "on-surface": "#191c1e",
+                    "tertiary-fixed": "#d9e3fa",
+                    "error-container": "#ffdad6",
+                    "surface-tint": "#1353d8",
+                    "surface-bright": "#f8f9fb",
+                    "on-tertiary-container": "#d4def5",
+                    "primary": "#003fb1",
+                    "inverse-surface": "#2e3132",
+                    "inverse-primary": "#b5c4ff",
+                    "secondary-container": "#fd761a",
+                    "surface-dim": "#d9dadc",
+                    "surface-container-low": "#f3f4f6",
+                    "on-tertiary": "#ffffff",
+                    "background": "#f8f9fb",
+                    "primary-container": "#1a56db",
+                    "on-secondary-container": "#5c2400",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-fixed": "#341100",
+                    "on-surface-variant": "#434654",
+                    "surface-container-highest": "#e1e2e4",
+                    "on-secondary": "#ffffff",
+                    "surface-container": "#edeef0",
+                    "on-tertiary-fixed": "#121c2c",
+                    "on-primary-fixed-variant": "#003dab",
+                    "on-primary": "#ffffff",
+                    "on-primary-fixed": "#00174d",
+                    "secondary-fixed-dim": "#ffb690",
+                    "on-background": "#191c1e",
+                    "on-primary-container": "#d4dcff",
+                    "on-error-container": "#93000a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-sm": "8px",
+                    "grid-margin-desktop": "64px",
+                    "stack-md": "16px",
+                    "section-gap-desktop": "80px",
+                    "section-gap-mobile": "40px",
+                    "stack-lg": "24px",
+                    "grid-gutter": "24px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Inter", "sans-serif"],
+                    "headline-md": ["Inter", "sans-serif"],
+                    "body-lg": ["Inter", "sans-serif"],
+                    "title-sm": ["Inter", "sans-serif"],
+                    "display-lg-mobile": ["Inter", "sans-serif"],
+                    "label-sm": ["Inter", "sans-serif"],
+                    "headline-md-mobile": ["Inter", "sans-serif"],
+                    "body-md": ["Inter", "sans-serif"]
+            },
+            "fontSize": {
+                    "display-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "title-sm": ["20px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "label-sm": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                    "headline-md-mobile": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .bento-card {
+            transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+        }
+        .bento-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(31, 41, 58, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 bg-surface-container-lowest shadow-sm h-20">
+<nav class="max-w-7xl mx-auto px-grid-margin-desktop flex items-center justify-between h-full">
+<div class="flex items-center gap-stack-lg">
+<span class="font-display-lg text-display-lg font-bold text-primary">Mono Gift</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-secondary transition-colors" href="#">Home</a>
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-secondary transition-colors" href="#">Products</a>
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-secondary transition-colors" href="#">Services</a>
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-secondary transition-colors" href="#">Portfolio</a>
+<a class="text-primary font-body-md text-body-md font-semibold border-b-2 border-secondary" href="#">About</a>
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-secondary transition-colors" href="#">Contact</a>
+</div>
+<button class="bg-secondary text-on-secondary px-6 py-2 rounded-lg font-body-md text-body-md font-bold transition-transform active:scale-95">
+                Consultation Request
+            </button>
+</nav>
+</header>
+<main class="pt-20">
+<!-- Hero Section: Brand Story -->
+<section class="relative min-h-[716px] flex items-center overflow-hidden py-section-gap-desktop">
+<div class="absolute inset-0 z-0">
+
+</div>
+<div class="max-w-7xl mx-auto px-grid-margin-desktop grid md:grid-cols-2 gap-grid-gutter items-center relative z-10">
+<div>
+<span class="text-secondary font-bold font-label-sm text-label-sm uppercase tracking-widest block mb-4">میراث ۱۲ ساله ما</span>
+<h1 class="font-display-lg text-display-lg text-primary mb-6 leading-tight">داستان مونو گیفت؛<br/>هنر هدیه دادن سازمانی</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-lg leading-relaxed">
+                        از سال ۱۳۹۱، مونو گیفت با هدف تغییر نگرش به هدایای تبلیغاتی فعالیت خود را آغاز کرد. ما باور داریم یک هدیه فراتر از یک کالا، پلی برای انتقال هویت و ارزش‌های برند شماست.
+                    </p>
+<div class="flex gap-stack-lg">
+<div class="text-center">
+<span class="block font-display-lg text-display-lg text-secondary">+۱۲</span>
+<span class="font-label-sm text-label-sm text-outline">سال تجربه</span>
+</div>
+<div class="w-px h-16 bg-outline-variant opacity-30"></div>
+<div class="text-center">
+<span class="block font-display-lg text-display-lg text-secondary">+۵۰۰</span>
+<span class="font-label-sm text-label-sm text-outline">مشتری وفادار</span>
+</div>
+</div>
+</div>
+<div class="relative group">
+<div class="absolute -inset-4 bg-primary-fixed-dim opacity-20 blur-3xl group-hover:opacity-30 transition-opacity"></div>
+<div class="relative aspect-square rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
+<img class="w-full h-full object-cover" data-alt="A professional high-end photograph of a minimalist corporate office setting for Mono Gift. The environment is filled with warm, soft natural light reflecting off clean glass surfaces and high-quality wooden desk accessories. In the background, a subtle team meeting is visible, conveying a sense of collaboration and luxury workspace. The aesthetic is bright, corporate-minimalist, and premium." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkiXqs1Zfmp2CP0ffveJSkwmEi9myh4WnRwHWrYqdjgqkChFyySzbP2kl_v9iK0zc8juyyGadrXG02N0o_HI6Z9s59OcADuX1yoKQQTRZngOX-0uk5liunhYTI2kG1MY4MKvTLIOF7PuV__T1CyttWmEGCaB6Yv7KvR0IpeqiRV4b4MP6wsZXCD0bQoeIrTKEEzzGPF2nS2Y4TutbhMT9jqjQux_U6zJAxkLMPMhngt92m-ukj26JRzb4zsO8vB6cuGFBLMdvfwG8"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Mission & Vision: Bento Grid -->
+<section class="bg-surface-container-low py-section-gap-desktop">
+<div class="max-w-7xl mx-auto px-grid-margin-desktop">
+<h2 class="text-center font-headline-md text-headline-md text-primary mb-16">نگاه ما به آینده</h2>
+<div class="grid md:grid-cols-3 gap-grid-gutter">
+<!-- Mission -->
+<div class="bento-card md:col-span-2 bg-surface-container-lowest p-stack-lg rounded-xl border border-outline-variant flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 bg-primary-container text-on-primary-container rounded-lg flex items-center justify-center mb-6">
+<span class="material-symbols-outlined">flag</span>
+</div>
+<h3 class="font-title-sm text-title-sm text-primary mb-4">ماموریت ما</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                                خلق تجربه‌های ماندگار از طریق طراحی و تامین هدایای سازمانی منحصر‌به‌فرد که باعث تقویت روابط کسب‌وکارها با ذینفعانشان می‌شود. ما متعهد به ارائه محصولاتی هستیم که تلفیقی از هنر، کیفیت و خلاقیت باشند.
+                            </p>
+</div>
+<div class="mt-8 flex gap-2">
+<span class="px-3 py-1 bg-primary-fixed text-on-primary-fixed-variant rounded-full text-xs font-bold">خلاقیت</span>
+<span class="px-3 py-1 bg-primary-fixed text-on-primary-fixed-variant rounded-full text-xs font-bold">پایداری</span>
+<span class="px-3 py-1 bg-primary-fixed text-on-primary-fixed-variant rounded-full text-xs font-bold">اصالت</span>
+</div>
+</div>
+<!-- Vision -->
+<div class="bento-card bg-primary text-on-primary p-stack-lg rounded-xl flex flex-col justify-center text-center">
+<div class="w-16 h-16 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-6">
+<span class="material-symbols-outlined text-4xl">visibility</span>
+</div>
+<h3 class="font-title-sm text-title-sm mb-4">چشم‌انداز</h3>
+<p class="font-body-md text-body-md opacity-90 leading-relaxed">
+                            تبدیل شدن به برترین مرجع هدایای لوکس و تخصصی در منطقه، با تکیه بر نوآوری در طراحی و زنجیره تامین هوشمند.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Us? Features -->
+<section class="py-section-gap-desktop bg-white">
+<div class="max-w-7xl mx-auto px-grid-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div class="max-w-2xl">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">چرا مونو گیفت را انتخاب می‌کنند؟</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">تمایز ما در جزئیاتی است که نادیده گرفته می‌شوند. ما فقط هدیه نمی‌دهیم، ما اعتبار برند شما را جابجا می‌کنیم.</p>
+</div>
+<button class="border-2 border-primary text-primary px-8 py-3 rounded-lg font-bold hover:bg-primary hover:text-white transition-all">مشاهده کاتالوگ</button>
+</div>
+<div class="grid md:grid-cols-4 gap-grid-gutter">
+<div class="group p-stack-md border-b-4 border-transparent hover:border-secondary transition-all">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4 group-hover:scale-110 transition-transform">workspace_premium</span>
+<h4 class="font-title-sm text-title-sm text-primary mb-2">کیفیت بی‌قید و شرط</h4>
+<p class="font-label-sm text-label-sm text-on-surface-variant">انتخاب دقیق متریال و کنترل کیفی در تمام مراحل تولید.</p>
+</div>
+<div class="group p-stack-md border-b-4 border-transparent hover:border-secondary transition-all">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4 group-hover:scale-110 transition-transform">custom_typography</span>
+<h4 class="font-title-sm text-title-sm text-primary mb-2">طراحی اختصاصی</h4>
+<p class="font-label-sm text-label-sm text-on-surface-variant">امکان شخصی‌سازی کامل محصولات متناسب با هویت بصری شما.</p>
+</div>
+<div class="group p-stack-md border-b-4 border-transparent hover:border-secondary transition-all">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4 group-hover:scale-110 transition-transform">shutter_speed</span>
+<h4 class="font-title-sm text-title-sm text-primary mb-2">سرعت در تحویل</h4>
+<p class="font-label-sm text-label-sm text-on-surface-variant">تعهد به زمان‌بندی دقیق در پروژه‌های بزرگ سازمانی.</p>
+</div>
+<div class="group p-stack-md border-b-4 border-transparent hover:border-secondary transition-all">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4 group-hover:scale-110 transition-transform">support_agent</span>
+<h4 class="font-title-sm text-title-sm text-primary mb-2">مشاوره رایگان</h4>
+<p class="font-label-sm text-label-sm text-on-surface-variant">همراهی تیم متخصص ما برای انتخاب هوشمندانه‌ترین هدیه.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Team Section -->
+<section class="py-section-gap-desktop bg-surface-container-high">
+<div class="max-w-7xl mx-auto px-grid-margin-desktop text-center">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">متخصصین مونو گیفت</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-16 max-w-xl mx-auto">تیمی از طراحان، هنرمندان و کارشناسان بازار که قلب تپنده مونو گیفت هستند.</p>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-grid-gutter">
+<!-- Member 1 -->
+<div class="group">
+<div class="aspect-[4/5] rounded-2xl overflow-hidden mb-4 relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A portrait of a professional Iranian male creative director in a high-end corporate setting. He is wearing a minimalist dark blazer over a clean white shirt. The background is a soft-focus office with warm lighting and wooden accents. Professional photography style, sharp focus, neutral tones, premium corporate aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAlkRMmLR4DhhDUvbPFDF2AHxzC-DXq8dON9FT0FCmlqf21yky8wDjcrdChuPLMjxaUcEoZdKPHNnSb67UDPlNQBCD73cDz2MkRHZrWmtvkyr1Z-YXEw7MTCu8F5PPgZM2Dh8NDeALPjpYM8UQqEh9JylWn7dtz9bv6z8LGNgDv8ydGidNcqExQyFs7aIPk6izDqL3gI_46uM41VmdBJDc7KS7zCf1ILTvefzlCGkIi1cmbWoclJ-eJwLeNvOaNM_QmM-eGGwM2jk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<div class="flex gap-4 text-white">
+<span class="material-symbols-outlined cursor-pointer hover:text-secondary-fixed">link</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-secondary-fixed">alternate_email</span>
+</div>
+</div>
+</div>
+<h5 class="font-title-sm text-title-sm text-primary">رضا علوی</h5>
+<p class="font-label-sm text-label-sm text-outline">مدیر هنری</p>
+</div>
+<!-- Member 2 -->
+<div class="group">
+<div class="aspect-[4/5] rounded-2xl overflow-hidden mb-4 relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A professional portrait of an Iranian female business consultant in a modern luxury office. She is dressed in a formal yet minimalist attire with a neutral hijab. The lighting is bright and airy, reflecting a high-end B2B service environment. Corporate photography, high contrast, soft bokeh background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAFQRKbAxGahQDuq9NAhZbDYxB8fEa2p_QszTqqXm5HxmnhGT7iUnFXidi3cXs1I7d-dYBXDL1SvbGeLj-YRbdhfiIAgth7WmArhaziO4FEu9C7Mm_UyYBsUXsQrUFEZ_EwuCldW0kET9RvRlL4vhUqpX3Z-Vmxe-9i0fbgn6kgkMia41dAkx0X_OwCq_ndHZReL_teEtAZNN_olJKAaN9M0ZEgDMNjebh08bEU5mJPhNdI9MDlqvmX6dmEr2wHELdwGETRm76YC8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<div class="flex gap-4 text-white">
+<span class="material-symbols-outlined cursor-pointer hover:text-secondary-fixed">link</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-secondary-fixed">alternate_email</span>
+</div>
+</div>
+</div>
+<h5 class="font-title-sm text-title-sm text-primary">سارا محبی</h5>
+<p class="font-label-sm text-label-sm text-outline">مدیر فروش و زنجیره تامین</p>
+</div>
+<!-- Member 3 -->
+<div class="group">
+<div class="aspect-[4/5] rounded-2xl overflow-hidden mb-4 relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Professional portrait of a male production manager in a clean, modern manufacturing workshop specializing in premium gifts. He is wearing high-quality smart-casual workwear. The background shows blurred high-end machinery and wooden gift boxes. Professional lighting, industrial-luxe aesthetic, shallow depth of field." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdzqh0k8cCDqvl5a1aFydZdu0TIKNKFnzhjytm57v0GyWVBGF_QpF87ikcmdy_8uxGMYbx55YfDLfpTwP_ZpC_2MRwor78ZmTN4Ssv3866_cHmd7WUq9SLnadNhbUauRepJVaYlF1mjuMdaMJjCE9IMx4EE3hM493CJibkiLVDRREz4xcIJ7VE3hInuCs_C_r8b4u1s5_QgJmhor6dZB5LTs3Et941y3z-jgpje6j_wXPfv6fehgEgDLOp1v0MQQvfW4d24wzhoz0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<div class="flex gap-4 text-white">
+<span class="material-symbols-outlined cursor-pointer hover:text-secondary-fixed">link</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-secondary-fixed">alternate_email</span>
+</div>
+</div>
+</div>
+<h5 class="font-title-sm text-title-sm text-primary">آرش راد</h5>
+<p class="font-label-sm text-label-sm text-outline">مدیر تولید</p>
+</div>
+<!-- Member 4 -->
+<div class="group">
+<div class="aspect-[4/5] rounded-2xl overflow-hidden mb-4 relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Professional portrait of a female Iranian customer success lead in a vibrant but minimalist corporate office. She has a welcoming smile and is wearing professional modern attire. The background features blurred white surfaces and soft blue design accents. High-quality corporate branding photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgVX4HBEMxPf7nczWze_zVgUhxEl2X9vApO6K_exRux7zxwgzQrJs-NGBsF-w72KbWF5NrHJhOKF0hMNTPFG7cdaxIYBbyhyPo8uGHWb88FcjWtA6vfyRIV8Od1rP552Jd927JhWw6gWQIMHdbUNdiUQlD6xZMlzX7shY2ScTgBP0x6s0xAVkZD0b5lkJIKgZaJFkiwR1YZdsKGoHZX2E-XHSstulpnUF71tdrRVQxd0EeUPNKGsE48mvfuktJyxxG8LhaoKDo99o"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<div class="flex gap-4 text-white">
+<span class="material-symbols-outlined cursor-pointer hover:text-secondary-fixed">link</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-secondary-fixed">alternate_email</span>
+</div>
+</div>
+</div>
+<h5 class="font-title-sm text-title-sm text-primary">مریم حسینی</h5>
+<p class="font-label-sm text-label-sm text-outline">مدیر روابط عمومی</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Certifications & Awards -->
+<section class="py-section-gap-desktop overflow-hidden">
+<div class="max-w-7xl mx-auto px-grid-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">گواهینامه‌ها و افتخارات</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">استانداردهایی که کیفیت خدمات ما را تضمین می‌کنند.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-12 items-center grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all">
+<div class="flex flex-col items-center gap-4">
+<span class="material-symbols-outlined text-6xl text-primary">verified_user</span>
+<span class="font-label-sm text-label-sm">ISO 9001:2015</span>
+</div>
+<div class="flex flex-col items-center gap-4">
+<span class="material-symbols-outlined text-6xl text-primary">award_star</span>
+<span class="font-label-sm text-label-sm">تندیس برند برتر ۹۹</span>
+</div>
+<div class="flex flex-col items-center gap-4">
+<span class="material-symbols-outlined text-6xl text-primary">handshake</span>
+<span class="font-label-sm text-label-sm">عضو رسمی اتاق بازرگانی</span>
+</div>
+<div class="flex flex-col items-center gap-4">
+<span class="material-symbols-outlined text-6xl text-primary">eco</span>
+<span class="font-label-sm text-label-sm">حامی محیط زیست</span>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-section-gap-desktop bg-primary text-on-primary">
+<div class="max-w-7xl mx-auto px-grid-margin-desktop text-center relative">
+<div class="absolute inset-0 overflow-hidden pointer-events-none opacity-10">
+
+</div>
+<h2 class="font-display-lg text-display-lg mb-6">آماده‌اید تا با هم خلق کنیم؟</h2>
+<p class="font-body-lg text-body-lg mb-10 opacity-90 max-w-2xl mx-auto">ما مشتاقانه آماده‌ایم تا بهترین پیشنهادها را برای هدیه بعدی سازمان شما ارائه دهیم. تخصص ما، اعتبار شماست.</p>
+<div class="flex flex-col sm:flex-row gap-stack-md justify-center">
+<button class="bg-secondary text-on-secondary px-10 py-4 rounded-lg font-bold text-lg hover:scale-105 transition-transform">درخواست مشاوره رایگان</button>
+<button class="bg-white/10 backdrop-blur-sm border border-white/20 px-10 py-4 rounded-lg font-bold text-lg hover:bg-white/20 transition-all">تماس با ما</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest w-full py-section-gap-desktop">
+<div class="max-w-7xl mx-auto px-grid-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-grid-gutter">
+<div class="md:col-span-1">
+<span class="font-display-lg text-display-lg font-bold text-primary mb-6 block">Mono Gift</span>
+<p class="text-on-surface-variant font-body-md text-body-md mb-6 leading-relaxed">
+                    پیشرو در طراحی و تامین هدایای تبلیغاتی لوکس و هوشمند با بیش از ۱۲ سال سابقه درخشان در همکاری با بزرگترین برندهای کشور.
+                </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all" href="#"><span class="material-symbols-outlined">share</span></a>
+</div>
+</div>
+<div>
+<h4 class="font-title-sm text-title-sm text-primary mb-6">دسترسی سریع</h4>
+<ul class="space-y-3">
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">خانه</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">محصولات</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">خدمات</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">نمونه کارها</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-title-sm text-title-sm text-primary mb-6">اطلاعات تماس</h4>
+<ul class="space-y-3">
+<li class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">call</span>
+                        ۰۲۱-۸۸۸۸۸۸۸۸
+                    </li>
+<li class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">mail</span>
+                        info@monogift.com
+                    </li>
+<li class="flex items-start gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm mt-1">location_on</span>
+                        تهران، خیابان ولیعصر، بالاتر از پارک وی، ساختمان مونو
+                    </li>
+</ul>
+</div>
+<div>
+<h4 class="font-title-sm text-title-sm text-primary mb-6">خبرنامه</h4>
+<p class="text-on-surface-variant text-label-sm mb-4">از آخرین محصولات و تخفیف‌های ویژه مطلع شوید.</p>
+<div class="relative">
+<input class="w-full bg-surface p-3 rounded-lg border border-outline-variant focus:ring-2 focus:ring-primary outline-none" placeholder="ایمیل شما" type="email"/>
+<button class="absolute left-2 top-2 bg-primary text-white p-1 rounded">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-grid-margin-desktop mt-section-gap-mobile pt-8 border-t border-outline-variant flex flex-col md:flex-row justify-between items-center gap-4">
+<span class="text-on-surface-variant font-label-sm">© 2024 Mono Gift. All rights reserved.</span>
+<div class="flex gap-6">
+<a class="text-on-surface-variant text-label-sm hover:text-primary" href="#">قوانین و مقررات</a>
+<a class="text-on-surface-variant text-label-sm hover:text-primary" href="#">سیاست حریم خصوصی</a>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interactions for scrolling
+        document.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('shadow-lg');
+                header.style.height = '70px';
+            } else {
+                header.classList.remove('shadow-lg');
+                header.style.height = '80px';
+            }
+        });
+
+        // Add reveal effect to bento cards
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.bento-card').forEach(card => {
+            card.classList.add('opacity-0', 'translate-y-10', 'transition-all', 'duration-700');
+            observer.observe(card);
+        });
+    </script>
+</body></html>

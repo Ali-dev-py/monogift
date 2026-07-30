@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="fa"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>تماس با ما | Mono Gift</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed-dim": "#bdc7dd",
+                    "tertiary": "#404a5d",
+                    "primary-fixed": "#dbe1ff",
+                    "secondary-fixed": "#ffdbca",
+                    "outline": "#737686",
+                    "primary-fixed-dim": "#b5c4ff",
+                    "outline-variant": "#c3c5d7",
+                    "surface": "#f8f9fb",
+                    "surface-variant": "#e1e2e4",
+                    "on-tertiary-fixed-variant": "#3d4759",
+                    "error": "#ba1a1a",
+                    "secondary": "#9d4300",
+                    "inverse-on-surface": "#f0f1f3",
+                    "surface-container-high": "#e7e8ea",
+                    "on-secondary-fixed-variant": "#783200",
+                    "tertiary-container": "#586275",
+                    "on-error": "#ffffff",
+                    "on-surface": "#191c1e",
+                    "tertiary-fixed": "#d9e3fa",
+                    "error-container": "#ffdad6",
+                    "surface-tint": "#1353d8",
+                    "surface-bright": "#f8f9fb",
+                    "on-tertiary-container": "#d4def5",
+                    "primary": "#003fb1",
+                    "inverse-surface": "#2e3132",
+                    "inverse-primary": "#b5c4ff",
+                    "secondary-container": "#fd761a",
+                    "surface-dim": "#d9dadc",
+                    "surface-container-low": "#f3f4f6",
+                    "on-tertiary": "#ffffff",
+                    "background": "#f8f9fb",
+                    "primary-container": "#1a56db",
+                    "on-secondary-container": "#5c2400",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-fixed": "#341100",
+                    "on-surface-variant": "#434654",
+                    "surface-container-highest": "#e1e2e4",
+                    "on-secondary": "#ffffff",
+                    "surface-container": "#edeef0",
+                    "on-tertiary-fixed": "#121c2c",
+                    "on-primary-fixed-variant": "#003dab",
+                    "on-primary": "#ffffff",
+                    "on-primary-fixed": "#00174d",
+                    "secondary-fixed-dim": "#ffb690",
+                    "on-background": "#191c1e",
+                    "on-primary-container": "#d4dcff",
+                    "on-error-container": "#93000a",
+                    "accent-orange": "#F97316",
+                    "accent-orange-hover": "#EA580C"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-sm": "8px",
+                    "grid-margin-desktop": "64px",
+                    "stack-md": "16px",
+                    "section-gap-desktop": "80px",
+                    "section-gap-mobile": "40px",
+                    "stack-lg": "24px",
+                    "grid-gutter": "24px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Inter", "system-ui"],
+                    "headline-md": ["Inter", "system-ui"],
+                    "body-lg": ["Inter", "system-ui"],
+                    "title-sm": ["Inter", "system-ui"],
+                    "label-sm": ["Inter", "system-ui"],
+                    "body-md": ["Inter", "system-ui"]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .fill-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+        .rtl-flip { transform: scaleX(-1); }
+    </style>
+</head>
+<body class="bg-background text-on-surface antialiased overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface-container-lowest shadow-sm h-20 transition-all duration-300">
+<div class="max-w-7xl mx-auto px-6 md:px-grid-margin-desktop flex items-center justify-between h-full">
+<div class="flex items-center gap-8">
+<a class="font-display-lg text-display-lg font-bold text-primary" href="#">Mono Gift</a>
+<nav class="hidden md:flex items-center gap-6">
+<a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Home</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Products</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Services</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Portfolio</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">About</a>
+<a class="font-body-md text-primary font-semibold border-b-2 border-secondary" href="#">Contact</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<button class="hidden md:block bg-primary text-on-primary px-6 py-2.5 rounded-lg font-semibold cursor-pointer active:scale-95 transition-all shadow-md">
+                    Consultation Request
+                </button>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[409px] min-h-[300px] flex items-center justify-center overflow-hidden bg-surface-container-high">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full opacity-40 grayscale" data-alt="A luxurious minimalist office space with soft morning sunlight streaming through large windows. The interior features high-end corporate furniture in neutral tones of gray and white, with subtle blue accents. The atmosphere is professional, calm, and prestigious, perfectly capturing the essence of a high-end concierge service." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAxmDIu8yi1h7bEv5EaPSgw-FVEPvk3pjKePzCeFGX_ZGkAWXP_KqdPzlmYgIOKPbWlBIQ3I3CNQB6zt3YphKX07o7D5czeCJasVaM0PQKPQt2G88xDIjTQ5ZE-mP52512jxYVcqScbsE97WF_cjECMxXkpTJQf-2dx6JBJC-h62UF7c4hh-3u5dQWGXaoiTcArAlXRpdbIBcAF87zMoWwLNZ_-3dT1RKMiJBXLoGUaTJe-4-NSzqlcZVe8oyC6m6qj_u5oNfph4KM')"></div>
+<div class="absolute inset-0 bg-gradient-to-b from-transparent to-background"></div>
+</div>
+<div class="relative z-10 text-center px-6">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-4">همیشه در کنار شما هستیم</h1>
+<p class="font-body-lg text-on-surface-variant max-w-2xl mx-auto">برای مشاوره هدایای تبلیغاتی خاص و شخصی‌سازی شده، با کارشناسان مونو گیفت در ارتباط باشید.</p>
+</div>
+</section>
+<!-- Main Contact Section -->
+<section class="max-w-7xl mx-auto px-6 md:px-grid-margin-desktop -mt-16 relative z-20 pb-section-gap-desktop">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-grid-gutter">
+<!-- Contact Form (Bento Style) -->
+<div class="lg:col-span-7 bg-surface-container-lowest rounded-xl shadow-xl p-8 md:p-12 border border-outline-variant">
+<h2 class="font-headline-md text-headline-md-mobile md:text-headline-md text-on-surface mb-8">ارسال پیام</h2>
+<form class="space-y-6" id="contactForm">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="flex flex-col gap-2">
+<label class="font-label-sm text-on-surface-variant">نام و نام خانوادگی</label>
+<input class="bg-surface-container-low border-none rounded-lg p-4 focus:ring-2 focus:ring-primary transition-all text-on-surface font-body-md outline-none" placeholder="مثلاً: علی رضایی" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-sm text-on-surface-variant">شماره تماس</label>
+<input class="bg-surface-container-low border-none rounded-lg p-4 focus:ring-2 focus:ring-primary transition-all text-on-surface font-body-md outline-none text-right" placeholder="۰۹۱۲۰۰۰۰۰۰۰" type="tel"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-sm text-on-surface-variant">موضوع پیام</label>
+<select class="bg-surface-container-low border-none rounded-lg p-4 focus:ring-2 focus:ring-primary transition-all text-on-surface font-body-md outline-none">
+<option>مشاوره خرید هدایای شرکتی</option>
+<option>پیگیری سفارش</option>
+<option>همکاری در فروش</option>
+<option>سایر موارد</option>
+</select>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-sm text-on-surface-variant">متن پیام</label>
+<textarea class="bg-surface-container-low border-none rounded-lg p-4 focus:ring-2 focus:ring-primary transition-all text-on-surface font-body-md outline-none resize-none" placeholder="پیام خود را اینجا بنویسید..." rows="5"></textarea>
+</div>
+<button class="w-full md:w-auto bg-accent-orange hover:bg-accent-orange-hover text-white px-12 py-4 rounded-lg font-bold text-lg shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all active:scale-95" type="submit">
+                            ارسال پیام
+                        </button>
+</form>
+</div>
+<!-- Info Sidebar -->
+<div class="lg:col-span-5 flex flex-col gap-6">
+<!-- Address Card -->
+<div class="bg-primary text-on-primary rounded-xl p-8 shadow-lg flex items-start gap-6 group hover:bg-primary-container transition-colors">
+<div class="bg-white/20 p-3 rounded-lg">
+<span class="material-symbols-outlined text-3xl">location_on</span>
+</div>
+<div>
+<h3 class="font-title-sm mb-2">نشانی دفتر مرکزی</h3>
+<p class="font-body-md leading-relaxed opacity-90">تهران، خیابان ولیعصر، نرسیده به میدان ونک، ساختمان اداری نگین، طبقه ۵، واحد ۵۰۲</p>
+</div>
+</div>
+<!-- Contact Details Bento -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-1 gap-6">
+<!-- Phones -->
+<div class="bg-surface-container-high rounded-xl p-6 shadow-sm border border-outline-variant/30 flex flex-col gap-4">
+<div class="flex items-center gap-3 text-secondary">
+<span class="material-symbols-outlined fill-icon">phone_in_talk</span>
+<h3 class="font-title-sm">شماره‌های تماس</h3>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between items-center group">
+<span class="font-body-md text-on-surface-variant">تلفن ثابت:</span>
+<span class="font-title-sm text-on-surface dir-ltr group-hover:text-primary transition-colors">۰۲۱-۸۸۸۸۰۰۰۰</span>
+</div>
+<div class="flex justify-between items-center group">
+<span class="font-body-md text-on-surface-variant">واحد فروش:</span>
+<span class="font-title-sm text-on-surface dir-ltr group-hover:text-primary transition-colors">۰۹۱۲۰۰۰۰۰۲۱</span>
+</div>
+</div>
+</div>
+<!-- Email & Hours -->
+<div class="bg-surface-container-high rounded-xl p-6 shadow-sm border border-outline-variant/30 flex flex-col gap-6">
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-3 text-secondary">
+<span class="material-symbols-outlined">mail</span>
+<h3 class="font-title-sm">پست الکترونیک</h3>
+</div>
+<p class="font-body-md text-on-surface dir-ltr text-right hover:text-primary cursor-pointer">info@monogift.ir</p>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-3 text-secondary">
+<span class="material-symbols-outlined">schedule</span>
+<h3 class="font-title-sm">ساعات کاری</h3>
+</div>
+<p class="font-body-md text-on-surface-variant">شنبه تا چهارشنبه: ۹:۰۰ الی ۱۸:۰۰</p>
+<p class="font-body-md text-on-surface-variant">پنجشنبه: ۹:۰۰ الی ۱۳:۳۰</p>
+</div>
+</div>
+</div>
+<!-- Social Icons -->
+<div class="flex justify-between items-center bg-white rounded-xl p-6 shadow-sm border border-outline-variant/30">
+<span class="font-title-sm text-on-surface-variant">ما را دنبال کنید</span>
+<div class="flex gap-4">
+<a class="w-10 h-10 flex items-center justify-center rounded-full bg-surface hover:bg-primary hover:text-white transition-all duration-300" href="#">
+<span class="material-symbols-outlined text-xl">share</span>
+</a>
+<a class="w-10 h-10 flex items-center justify-center rounded-full bg-surface hover:bg-primary hover:text-white transition-all duration-300" href="#">
+<span class="material-symbols-outlined text-xl">camera</span>
+</a>
+<a class="w-10 h-10 flex items-center justify-center rounded-full bg-surface hover:bg-primary hover:text-white transition-all duration-300" href="#">
+<span class="material-symbols-outlined text-xl">public</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Map Section -->
+<section class="w-full h-[500px] bg-surface-container relative">
+<div class="w-full h-full grayscale hover:grayscale-0 transition-all duration-700 cursor-pointer" data-location="Tehran" style="">
+<!-- Map Placeholder with data-location -->
+<div class="w-full h-full bg-surface-dim flex items-center justify-center relative overflow-hidden">
+<div class="absolute inset-0 opacity-60" data-alt="A detailed vector-style map of Tehran city center, focusing on the Vanak square area. The map uses a minimalist aesthetic with soft blues and grays, clear street names in Persian and English, and a prominent orange marker pinpointing the central corporate office location." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCPvEiYUGcw8R9jhwhRnhYHmyA_YgiIZjQxBD-5IqGevTLIOvvW_dPdLM1VJGu0U18wQ4pDVPmTVqRCO9h26gpPJCxWWKWCm71k1t3UvL9_6qVYgemM0OkmJX-i_7_UNTwaWjVzh0YI0Hf1H0NqQ9wKr4qR0zsBJT3K8_YVYIn7bNqT4JJGWJlyUc8myHiS95tbEzBekQZrEtgYxO4F-v0x34OPyvmefNXJzmLKORMKQx2FdVNh6UUaaw63G5u31tIc2NPlFkAptpc')"></div>
+<div class="relative z-10 bg-white/90 backdrop-blur px-8 py-4 rounded-full shadow-2xl border border-primary/20 flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl animate-bounce">location_on</span>
+<span class="font-title-sm text-primary">مشاهده روی نقشه تعاملی</span>
+</div>
+</div>
+</div>
+<!-- Map Overlay Floating Card -->
+<div class="absolute bottom-10 right-10 hidden md:block bg-surface-container-lowest p-6 rounded-xl shadow-2xl max-w-sm border border-outline-variant">
+<h4 class="font-title-sm text-primary mb-2">دسترسی آسان</h4>
+<p class="font-body-md text-on-surface-variant mb-4">نزدیک‌ترین ایستگاه اتوبوس: ایستگاه توانیر (BRT خط ۷)</p>
+<button class="flex items-center gap-2 text-secondary font-bold hover:gap-4 transition-all">
+<span>مسیریابی با نقشه</span>
+<span class="material-symbols-outlined rtl-flip">arrow_forward</span>
+</button>
+</div>
+</section>
+<!-- Newsletter / CTA -->
+<section class="bg-surface-container-lowest py-section-gap-desktop">
+<div class="max-w-7xl mx-auto px-6 md:px-grid-margin-desktop">
+<div class="bg-secondary-fixed rounded-2xl p-12 text-center flex flex-col items-center">
+<span class="material-symbols-outlined text-5xl text-secondary mb-6">workspace_premium</span>
+<h2 class="font-display-lg text-secondary mb-4">به دنبال یک هدیه خاص هستید؟</h2>
+<p class="font-body-lg text-on-secondary-fixed-variant mb-8 max-w-xl">کاتالوگ جدید مونو گیفت شامل مجموعه‌ای از برترین محصولات ۲۰۲۴ را همین حالا دریافت کنید.</p>
+<div class="flex flex-col sm:flex-row gap-4 w-full max-w-md">
+<input class="flex-grow bg-white border-none rounded-lg px-6 py-4 outline-none focus:ring-2 focus:ring-secondary transition-all" placeholder="آدرس ایمیل خود را وارد کنید" type="email"/>
+<button class="bg-secondary text-white px-8 py-4 rounded-lg font-bold shadow-lg hover:shadow-xl transition-all">دریافت کاتالوگ</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest dark:bg-surface-dim w-full py-section-gap-desktop border-t border-outline-variant/20">
+<div class="max-w-7xl mx-auto px-6 md:px-grid-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-grid-gutter">
+<div class="md:col-span-1">
+<h3 class="font-display-lg text-display-lg font-bold text-primary mb-6">Mono Gift</h3>
+<p class="font-body-md text-on-surface-variant leading-relaxed">ارائه‌دهنده راهکارهای خلاقانه هدایای تبلیغاتی و سازمانی با رویکردی لوکس و مینیمال برای کسب‌وکارهای مدرن.</p>
+</div>
+<div>
+<h4 class="font-title-sm text-secondary mb-6">دسترسی سریع</h4>
+<ul class="space-y-4">
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Home</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Products</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Services</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-title-sm text-secondary mb-6">راهنمای مشتریان</h4>
+<ul class="space-y-4">
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Portfolio</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">About</a></li>
+<li><a class="text-secondary font-bold" href="#">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-title-sm text-secondary mb-6">اطلاعات حقوقی</h4>
+<p class="font-body-md text-on-surface-variant mb-6">تمامی حقوق مادی و معنوی این وب‌سایت محفوظ می‌باشد.</p>
+<p class="font-label-sm text-outline">© 2024 Mono Gift. All rights reserved.</p>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interactions for form
+        const form = document.getElementById('contactForm');
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const btn = form.querySelector('button');
+            const originalText = btn.innerText;
+            btn.innerText = 'در حال ارسال...';
+            btn.disabled = true;
+            
+            setTimeout(() => {
+                btn.innerText = 'پیام شما با موفقیت ارسال شد';
+                btn.classList.replace('bg-accent-orange', 'bg-green-600');
+                form.reset();
+                setTimeout(() => {
+                    btn.innerText = originalText;
+                    btn.classList.replace('bg-green-600', 'bg-accent-orange');
+                    btn.disabled = false;
+                }, 3000);
+            }, 1500);
+        });
+
+        // Sticky header effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('h-16', 'shadow-lg');
+            } else {
+                header.classList.remove('h-16', 'shadow-lg');
+            }
+        });
+    </script>
+</body></html>
