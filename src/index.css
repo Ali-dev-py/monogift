@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-surface: #f8f9fb;
+    --color-surface-dim: #d9dadc;
+    --color-surface-bright: #f8f9fb;
+    --color-surface-container-lowest: #ffffff;
+    --color-surface-container-low: #f3f4f6;
+    --color-surface-container: #edeef0;
+    --color-surface-container-high: #e7e8ea;
+    --color-surface-container-highest: #e1e2e4;
+    --color-on-surface: #191c1e;
+    --color-on-surface-variant: #434654;
+    --color-inverse-surface: #2e3132;
+    --color-inverse-on-surface: #f0f1f3;
+    --color-outline: #737686;
+    --color-outline-variant: #c3c5d7;
+    --color-surface-tint: #1353d8;
+    --color-primary: #003fb1;
+    --color-on-primary: #ffffff;
+    --color-primary-container: #1a56db;
+    --color-on-primary-container: #d4dcff;
+    --color-inverse-primary: #b5c4ff;
+    --color-secondary: #9d4300;
+    --color-on-secondary: #ffffff;
+    --color-secondary-container: #fd761a;
+    --color-on-secondary-container: #5c2400;
+    --color-tertiary: #404a5d;
+    --color-on-tertiary: #ffffff;
+    --color-tertiary-container: #586275;
+    --color-on-tertiary-container: #d4def5;
+    --color-error: #ba1a1a;
+    --color-on-error: #ffffff;
+    --color-error-container: #ffdad6;
+    --color-on-error-container: #93000a;
+    --color-primary-fixed: #dbe1ff;
+    --color-primary-fixed-dim: #b5c4ff;
+    --color-on-primary-fixed: #00174d;
+    --color-on-primary-fixed-variant: #003dab;
+    --color-secondary-fixed: #ffdbca;
+    --color-secondary-fixed-dim: #ffb690;
+    --color-on-secondary-fixed: #341100;
+    --color-on-secondary-fixed-variant: #783200;
+    --color-tertiary-fixed: #d9e3fa;
+    --color-tertiary-fixed-dim: #bdc7dd;
+    --color-on-tertiary-fixed: #121c2c;
+    --color-on-tertiary-fixed-variant: #3d4759;
+    --color-background: #f8f9fb;
+    --color-on-background: #191c1e;
+    --color-surface-variant: #e1e2e4;
+
+    /* Spacing & Sizes */
+    --spacing-section-gap-desktop: 80px;
+    --spacing-section-gap-mobile: 40px;
+    --spacing-grid-margin-desktop: 64px;
+    --spacing-grid-gutter: 24px;
+    --spacing-stack-sm: 8px;
+    --spacing-stack-md: 16px;
+    --spacing-stack-lg: 24px;
+
+    /* Rounded */
+    --radius-sm: 0.25rem;
+    --radius-default: 0.5rem;
+    --radius-md: 0.75rem;
+    --radius-lg: 1rem;
+    --radius-xl: 1.5rem;
+    --radius-full: 9999px;
+  }
+
+  body {
+    font-family: 'Vazirmatn', 'Inter', sans-serif;
+    background-color: var(--color-background);
+    color: var(--color-on-background);
+    direction: rtl;
+    text-align: right;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+@theme {
+  --color-surface: var(--color-surface);
+  --color-surface-dim: var(--color-surface-dim);
+  --color-surface-bright: var(--color-surface-bright);
+  --color-surface-container-lowest: var(--color-surface-container-lowest);
+  --color-surface-container-low: var(--color-surface-container-low);
+  --color-surface-container: var(--color-surface-container);
+  --color-surface-container-high: var(--color-surface-container-high);
+  --color-surface-container-highest: var(--color-surface-container-highest);
+  --color-on-surface: var(--color-on-surface);
+  --color-on-surface-variant: var(--color-on-surface-variant);
+  --color-inverse-surface: var(--color-inverse-surface);
+  --color-inverse-on-surface: var(--color-inverse-on-surface);
+  --color-outline: var(--color-outline);
+  --color-outline-variant: var(--color-outline-variant);
+  --color-surface-tint: var(--color-surface-tint);
+  --color-primary: var(--color-primary);
+  --color-on-primary: var(--color-on-primary);
+  --color-primary-container: var(--color-primary-container);
+  --color-on-primary-container: var(--color-on-primary-container);
+  --color-inverse-primary: var(--color-inverse-primary);
+  --color-secondary: var(--color-secondary);
+  --color-on-secondary: var(--color-on-secondary);
+  --color-secondary-container: var(--color-secondary-container);
+  --color-on-secondary-container: var(--color-on-secondary-container);
+  --color-tertiary: var(--color-tertiary);
+  --color-on-tertiary: var(--color-on-tertiary);
+  --color-tertiary-container: var(--color-tertiary-container);
+  --color-on-tertiary-container: var(--color-on-tertiary-container);
+  --color-error: var(--color-error);
+  --color-on-error: var(--color-on-error);
+  --color-error-container: var(--color-error-container);
+  --color-on-error-container: var(--color-on-error-container);
+  --color-primary-fixed: var(--color-primary-fixed);
+  --color-primary-fixed-dim: var(--color-primary-fixed-dim);
+  --color-on-primary-fixed: var(--color-on-primary-fixed);
+  --color-on-primary-fixed-variant: var(--color-on-primary-fixed-variant);
+  --color-secondary-fixed: var(--color-secondary-fixed);
+  --color-secondary-fixed-dim: var(--color-secondary-fixed-dim);
+  --color-on-secondary-fixed: var(--color-on-secondary-fixed);
+  --color-on-secondary-fixed-variant: var(--color-on-secondary-fixed-variant);
+  --color-tertiary-fixed: var(--color-tertiary-fixed);
+  --color-tertiary-fixed-dim: var(--color-tertiary-fixed-dim);
+  --color-on-tertiary-fixed: var(--color-on-tertiary-fixed);
+  --color-on-tertiary-fixed-variant: var(--color-on-tertiary-fixed-variant);
+  --color-background: var(--color-background);
+  --color-on-background: var(--color-on-background);
+  --color-surface-variant: var(--color-surface-variant);
+
+  --spacing-section-gap-desktop: var(--spacing-section-gap-desktop);
+  --spacing-section-gap-mobile: var(--spacing-section-gap-mobile);
+  --spacing-grid-margin-desktop: var(--spacing-grid-margin-desktop);
+  --spacing-grid-gutter: var(--spacing-grid-gutter);
+  --spacing-stack-sm: var(--spacing-stack-sm);
+  --spacing-stack-md: var(--spacing-stack-md);
+  --spacing-stack-lg: var(--spacing-stack-lg);
+
+  --radius-sm: var(--radius-sm);
+  --radius-default: var(--radius-default);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-xl: var(--radius-xl);
+  --radius-full: var(--radius-full);
+}
